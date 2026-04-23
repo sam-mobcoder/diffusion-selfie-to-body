@@ -1,0 +1,16 @@
+torch==2.8.0
+torchvision==0.23.0
+diffusers>=0.30.0
+transformers>=4.40.0
+accelerate>=0.30.0
+safetensors>=0.4.2
+insightface>=0.7.3
+onnxruntime-gpu>=1.17.0
+opencv-python>=4.9.0.80
+Pillow>=10.0.0
+numpy>=1.24.0
+huggingface_hub>=0.23.0
+controlnet-aux>=0.0.9
+compel>=2.0.2
+mediapipe>=0.10.0
+git+https://github.com/tencent-ailab/IP-Adapter.git
